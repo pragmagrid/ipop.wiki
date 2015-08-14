@@ -100,25 +100,8 @@ Visit the [downloads page ](https://github.com/ipop-project/downloads/releases) 
     cd ipop-14.07.0-x86_64_CentOS6
     ```
 
-2.  Update the `config.json` file with proper XMPP server address, and the
-    user name and password of the XMPP user. You can use existing public XMPP services,
-    or you can also [[setup your own XMPP server|Installing XMPP Server]].
-    GroupVPN currently supports static
-    IPv4 address assignment - you must configure a different IPv4 address for each 
-    machine (e.g. 192.168.5.1 for machine 1 and 192.168.5.2 for machine 2).
+2. Replace the default configuration file, _config.json_, in the IPOP folder with the new one you received. If you received more than one configuration file, each file is to be used on a separate PC. Do not duplicate a configuration file on multiple PCs as this will cause errors. 
 
-    ```bash
-    {
-        "xmpp_username": "username@gmail.com",
-        "xmpp_password": "enter-password-here",
-        "xmpp_host": "talk.google.com",
-        "ip4": "192.168.5.1",
-        "ip4_mask": 24,
-        "stat_report": true,
-        "tincan_logging": 0,
-        "controller_logging": "DEBUG"
-    }
-    ```
 
 ## Running GroupVPN
 
@@ -145,11 +128,21 @@ Visit the [downloads page ](https://github.com/ipop-project/downloads/releases) 
 
 4.  Check the network devices and ip address for your device
 
-    ```bash
-    /sbin/ifconfig ipop
-    ```
+   ```bash
+/sbin/ifconfig ipop
+ipop      Link encap:Ethernet  HWaddr 2e:08:ac:aa:60:6b
+          inet addr:10.254.0.18  Bcast:10.254.0.255  Mask:255.255.255.0
+          inet6 addr: fe80::2c08:acff:feaa:606b/64 Scope:Link
+          inet6 addr: fd50:dbc:41f2:4a3c:deb0:b0e:179:b030/64 Scope:Global
+          UP BROADCAST RUNNING NOARP MULTICAST  MTU:1280  Metric:1
+          RX packets:185162 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:21727 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:500
+          RX bytes:33721111 (33.7 MB)  TX bytes:19202048 (19.2 MB)
 
-    [[ifconfig.png]]
+   ```
+
+   
 
 **Run GroupVPN on another machine using same credentials and they will connect
 with each other.**
@@ -212,4 +205,4 @@ Set the "on-demand_connection" field to true allows on-demand connection. Omitti
 
 
 ### Troubleshooting
-1. If you are experiencing difficulties getting your system successfully started further literature is available  in the GRAPLE FAQs and at [IPOP-Project website](https://github.com/ipop-project/documentation/wiki).
+1. If you are experiencing difficulties connecting to the network successfully, further literature is available   at [IPOP-Project website](https://github.com/ipop-project/documentation/wiki). If you are still facing issues, feel free to send a email to Saumitra Aditya [saumitraaditya@ufl.edu].
