@@ -1,7 +1,7 @@
 ### Preparation: 
-1. You will need a proper configuration file to join the PRAGMA IPOP overlay. To obtain this configuration file, please send an email to Saumitra Aditya [saumitraaditya at ufl.edu] and CC Renato Figueiredo [renato@acis.ufl.edu]. Please include in your email your name, affiliation, and the number of computers you are going to connect to the PRAGMA IPOP network.
+1. You will need a proper configuration file to join the PRAGMA IPOP overlay. To obtain this configuration file, please send an email to Saumitra Aditya [saumitraaditya@ufl.edu] and CC Renato Figueiredo [renato@acis.ufl.edu]. Please include in your email your name, affiliation, and the number of computers you are going to connect to the PRAGMA IPOP network.
 
-## Installation Instructions- Windows(tested on Windows 7)
+### Installation Instructions- Windows(tested on Windows 7)
 **Installation of dependencies**
 
 1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2010](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
