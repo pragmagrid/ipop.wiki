@@ -1,85 +1,6 @@
 ### Preparation: 
 1. You will need a proper configuration file to join the PRAGMA IPOP overlay. To obtain this configuration file, please send an email to Saumitra Aditya [saumitraaditya@ufl.edu] and CC Renato Figueiredo [renato@acis.ufl.edu]. Please include in your email your name, affiliation, and the number of computers you are going to connect to the PRAGMA IPOP network.
 
-### Installation Instructions- Windows(tested on Windows 7)
-**Installation of dependencies**
-
-1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2010](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
-
-1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40784). (Both are currently required.)
-
-1. Install [Python 2.7 for Windows](http://www.python.org/ftp/python/2.7.5/python-2.7.5.msi).
-
-1. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
-
-1. Rename the newly installed tap-device to '**ipop**'.
-
-    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-1.jpg)
-    
-    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-2.jpg)
-
-
-***
-    
-### Install GroupVPN
-
-1. [Download GroupVPN for Windows](https://github.com/ipop-project/downloads/releases/download/v15.01.0/ipop-v15.01.0-x86_win7.zip).
-
-1. Extract '**ipop-15.01.0-x86_win7.zip**', preferably to your system root folder, e.g., _C:\_. You should have a directory similar to c:\ipop-15.01.0-x86_win7.
-
-1. You will need the configuration file you requested by email before you proceed to the next step. 
-
-1. Replace the default configuration file, _config.json_, in the IPOP folder with the new one you received. If you received more than one configuration file, each file is to be used on a separate PC. Do not duplicate a configuration file on multiple PCs as this will cause errors.
-  
-1. Open a Windows command console with administrative privileges, by right clicking on _Command Prompt_ and selecting _Run as administrator_.
-
-    [[https://github.com/ipop-project/documentation/wiki/RunAs.png]]
-
-1. Change your current working directory to the directory containing the IPOP executables and run the following command.
- ```
-setup_interface.bat
- ```
-
-1. In the same command console, install IPOP Service using the following command.
- ```
-IPoPSvc --install
- ```
-
-    [[https://github.com/ipop-project/documentation/wiki/SvcInstalled.png]]
-
-***
-
-### Run GroupVPN
-
-1. To run in the native mode as a Windows service start the service from the Windows Service Control Manager or run the command
- ```
-net start IPoPService
- ```
-
-1. Verify connectivity by pinging the UF node.
-
-   Once you have successfully connected to IPOP network, a test node deployed at UF is reachable at IP address 10.254.0.1. In the command console run the following command. 
-
- ```
-ping 10.254.0.1
- ```
-
-   The output should indicate if the host is reachable and the time taken to contact it. Please note, that it can take up to a minute for the IPOP service to fully initialize and the ping test to work.
-
-1. (Optional) The service, by default, is not configured to start automatically. You are required to either manually start the service each time the computer boots, or change the service start mode to Automatic (Delayed Start). This start mode allows Windows to automatically start the service at the appropriate time whenever the computer is booted.
-    [[https://github.com/ipop-project/documentation/wiki/AutoDelayedStart.png]]
-
-***
-
-### Stop IPOP GroupVPN software
-1. The IPOP VPN is stopped by running the net stop command or stopping the service via the Windows Service Control Manager.
-
- ```
-net stop IPoPService
- ```
-
-***
-
 ### Installation Instructions- Ubuntu Linux
 These instructions are for Ubuntu 14.04 or higher or Debian Wheezy (64-bit).
 Visit the [downloads page ](https://github.com/ipop-project/downloads/releases) to get packages for additional platforms.
@@ -184,24 +105,85 @@ sudo ./watchdog.py -c config.json
 
 ***
 
-## On-demand GroupVPN Connection mode
+### Installation Instructions- Windows(tested on Windows 7)
+**Installation of dependencies**
 
-GroupVPN has two modes on establishing the P2P connection. One create P2P connection once it starts to run, the other starts to establish connection when there appears a packet that is destined to a node without P2P connection yet. We call former as proactive mode and latter as on-demand mode. 
+1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2010](http://www.microsoft.com/en-us/download/details.aspx?id=5555)
 
-### Proactive Connection Mode
- Proactive connection establishes connection to all remote nodes right after it starts to run. The established connections are persistent given that the GroupVPN is running. It is the default mdoe of operation, but has a drawback of connection overhead when the node number increases. Note that when new node appears on GroupVPN, it establishes connections to all nodes in the GroupVPN network. 
+1. Install [MS Visual C++ x86 Redistributable Packages for Visual Studio 2013](http://www.microsoft.com/en-us/download/details.aspx?id=40784). (Both are currently required.)
 
-### On-demand Connection Mode
- On-demand connection mode establishes P2P connection only when there is a demand on connection. Technically, when a packet that is destined to a node without P2P connection yet is captured in a tap device, it starts to establish P2P connection. This mode of connection is useful for reducing connection overhead. It also disconnects P2P connection after given threshold of period without traffic.  On-demand connection is configurable through config file. Below two fields are relevant to on-demand connection mode. 
+1. Install [Python 2.7 for Windows](http://www.python.org/ftp/python/2.7.5/python-2.7.5.msi).
 
-```bash
-{
-    "on-demand_connection": true,
-    "on-demand_inactive_timeout": 600
-}
-```
+1. Install [tap-installer from OpenVPN](http://swupdate.openvpn.org/community/releases/tap-windows-9.9.2_3.exe).
 
-Set the "on-demand_connection" field to true allows on-demand connection. Omitting or setting false this field makes the GroupVPN run on default(proactive) mode. "On-demand_inactive_timeout" sets the threshold period of disconnecting P2P. 
+1. Rename the newly installed tap-device to '**ipop**'.
+
+    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-1.jpg)
+    
+    ![](https://raw.githubusercontent.com/GRAPLE/documentation/master/svpn-win-2.jpg)
+
+
+***
+    
+### Install GroupVPN
+
+1. [Download GroupVPN for Windows](https://github.com/ipop-project/downloads/releases/download/v15.01.0/ipop-v15.01.0-x86_win7.zip).
+
+1. Extract '**ipop-15.01.0-x86_win7.zip**', preferably to your system root folder, e.g., _C:\_. You should have a directory similar to c:\ipop-15.01.0-x86_win7.
+
+1. You will need the configuration file you requested by email before you proceed to the next step. 
+
+1. Replace the default configuration file, _config.json_, in the IPOP folder with the new one you received. If you received more than one configuration file, each file is to be used on a separate PC. Do not duplicate a configuration file on multiple PCs as this will cause errors.
+  
+1. Open a Windows command console with administrative privileges, by right clicking on _Command Prompt_ and selecting _Run as administrator_.
+
+    [[https://github.com/ipop-project/documentation/wiki/RunAs.png]]
+
+1. Change your current working directory to the directory containing the IPOP executables and run the following command.
+ ```
+setup_interface.bat
+ ```
+
+1. In the same command console, install IPOP Service using the following command.
+ ```
+IPoPSvc --install
+ ```
+
+    [[https://github.com/ipop-project/documentation/wiki/SvcInstalled.png]]
+
+***
+
+### Run GroupVPN
+
+1. To run in the native mode as a Windows service start the service from the Windows Service Control Manager or run the command
+ ```
+net start IPoPService
+ ```
+
+1. Verify connectivity by pinging the UF node.
+
+   Once you have successfully connected to IPOP network, a test node deployed at UF is reachable at IP address 10.254.0.1. In the command console run the following command. 
+
+ ```
+ping 10.254.0.1
+ ```
+
+   The output should indicate if the host is reachable and the time taken to contact it. Please note, that it can take up to a minute for the IPOP service to fully initialize and the ping test to work.
+
+1. (Optional) The service, by default, is not configured to start automatically. You are required to either manually start the service each time the computer boots, or change the service start mode to Automatic (Delayed Start). This start mode allows Windows to automatically start the service at the appropriate time whenever the computer is booted.
+    [[https://github.com/ipop-project/documentation/wiki/AutoDelayedStart.png]]
+
+***
+
+### Stop IPOP GroupVPN software
+1. The IPOP VPN is stopped by running the net stop command or stopping the service via the Windows Service Control Manager.
+
+ ```
+net stop IPoPService
+ ```
+
+***
+
 
 
 ### Troubleshooting
