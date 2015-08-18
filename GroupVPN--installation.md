@@ -23,9 +23,9 @@
     
 ### Install GroupVPN
 
-1. [Download GroupVPN for Windows](http://goo.gl/sY5yvo).
+1. [Download GroupVPN for Windows](https://github.com/ipop-project/downloads/releases/download/v15.01.0/ipop-v15.01.0-x86_win7.zip).
 
-1. Extract '**ipop-14.07.0-x86_win7.zip**', preferably to your system root folder, e.g., _C:\_. You should have a directory similar to c:\ipop-14.07.0-x86_win7.
+1. Extract '**ipop-15.01.0-x86_win7.zip**', preferably to your system root folder, e.g., _C:\_. You should have a directory similar to c:\ipop-15.01.0-x86_win7.
 
 1. You will need the configuration file you requested by email before you proceed to the next step. 
 
@@ -56,9 +56,9 @@ IPoPSvc --install
 net start IPoPService
  ```
 
-1. Verify connectivity by pinging the Condor Central Manager.
+1. Verify connectivity by pinging the UF node.
 
-   Once you have successfully connected to IPOP network, the condor central manager is reachable at IP address 10.254.0.1. In the command console run the following command. 
+   Once you have successfully connected to IPOP network, a test node deployed at UF is reachable at IP address 10.254.0.1. In the command console run the following command. 
 
  ```
 ping 10.254.0.1
@@ -81,7 +81,7 @@ net stop IPoPService
 ***
 
 ### Installation Instructions- Ubuntu Linux
-These instructions are for Ubuntu 12.04 or higher or Debian Wheezy (64-bit).
+These instructions are for Ubuntu 14.04 or higher or Debian Wheezy (64-bit).
 Visit the [downloads page ](https://github.com/ipop-project/downloads/releases) to get packages for additional platforms.
 
 ## Download and configure GroupVPN
