@@ -1,27 +1,31 @@
-# Installation  
+#Getting Started  
+
+## Install IPOP  
 As a first step install IPoP GVPN on your system.  
 [GVPN setup](https://github.com/pragmagrid/ipop/wiki/GroupVPN--installation)     
-The NFS server can be accessed on IPoP IP- 10.254.0.1
+
   
 ## Set up NFS (Ubuntu Linux).
   
-Install NFS client.  
+**1.**  Install NFS client.  
   
 ```bash
-sudo apt-get install portmap nfs-common
+    sudo apt-get install portmap nfs-common
 ```    
-Create a directory to be used as mount-point for NFS.  
+**2.** Create a directory to be used as mount-point for NFS.  
 ```bash
-mkdir pragmadrive
+    mkdir pragmadrive
 ```  
-Mount NFS share drive.
+**3.** Mount NFS share drive.
 ```bash
-sudo mount 10.254.0.1:/home/ipop-user/PragmaDrive pragmadrive/
-```  
-Test if you can access the contents on the remote drive.  
+    sudo mount 10.254.0.1:/home/ipop-user/PragmaDrive pragmadrive/
+```   
+Where 10.254.0.1 is IPOP address of the NFS server and '/home/ipop-user/PragmaDrive' is the path of the NFS share on the server.  
+
+**4.** Test if you can access the contents on the remote drive.  
 ```bash
-cat pragmadrive/welcome.txt 
-Welcome to PragmaDrive!!!
+    cat pragmadrive/welcome.txt 
+    Welcome to PragmaDrive!!!
 ```  
 If you see the contents of remote file "welcome.txt" you are good to go.    
 
