@@ -62,11 +62,16 @@ ipop      Link encap:Ethernet  HWaddr 2e:08:ac:aa:60:6b
           RX bytes:33721111 (33.7 MB)  TX bytes:19202048 (19.2 MB)
 
    ```
+5. Verify connectivity by pinging the UF node.
 
+   Once you have successfully connected to IPOP network, a test node deployed at UF is reachable at IP address 10.254.0.1. In the command console run the following command. 
+
+ ```
+ping 10.254.0.1
+ ```
    
 
-**Run GroupVPN on another machine using same credentials and they will connect
-with each other.**
+
 
 ## Stopping GroupVPN
 
@@ -160,7 +165,7 @@ IPoPSvc --install
 net start IPoPService
  ```
 
-1. Verify connectivity by pinging the UF node.
+2. Verify connectivity by pinging the UF node.
 
    Once you have successfully connected to IPOP network, a test node deployed at UF is reachable at IP address 10.254.0.1. In the command console run the following command. 
 
