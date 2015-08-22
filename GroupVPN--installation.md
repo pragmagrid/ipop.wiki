@@ -16,9 +16,9 @@ Visit the [downloads page ](https://github.com/ipop-project/downloads/releases) 
     ```
 
     ```bash
-    wget -O ipop-14.07.0-x86_64_CentOS6.tar.gz http://goo.gl/3nHK7Z
-    tar xvzf ipop-14.07.0-x86_64_CentOS6.tar.gz
-    cd ipop-14.07.0-x86_64_CentOS6
+    https://github.com/ipop-project/downloads/releases/download/v15.01.01/ipop-15.01.01_centos7.tar.gz
+    tar xvzf ipop-15.01.01_centos7.tar.gz
+    cd ipop-15.01.01_centos7
     ```
 
 2. Replace the default configuration file, _config.json_, in the IPOP folder with the new one you received. If you received more than one configuration file, each file is to be used on a separate PC. Do not duplicate a configuration file on multiple PCs as this will cause errors. 
