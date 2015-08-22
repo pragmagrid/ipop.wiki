@@ -1,6 +1,7 @@
 # Installation  
 As a first step install IPoP GVPN on your system.  
-[GVPN setup](https://github.com/pragmagrid/ipop/wiki/GroupVPN--installation)   
+[GVPN setup](https://github.com/pragmagrid/ipop/wiki/GroupVPN--installation)     
+The NFS server can be accessed on IPoP IP- 10.254.0.1
   
 ## Set up NFS (Ubuntu Linux).
   
