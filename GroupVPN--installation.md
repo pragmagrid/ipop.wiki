@@ -10,13 +10,13 @@ Visit the [downloads page ](https://github.com/ipop-project/downloads/releases) 
 1.  Download GroupVPN and extract for Ubuntu or CentOS
 
     ```bash
-    wget -O ipop-15.01.0_ubuntu14.tar.gz http://goo.gl/iBRgx1
+    wget https://github.com/ipop-project/downloads/releases/download/v15.01.0/ipop-15.01.0_ubuntu14.tar.gz
     tar xvzf ipop-15.01.0_ubuntu14.tar.gz
     cd ipop-15.01.0_ubuntu14
     ```
 
     ```bash
-    https://github.com/ipop-project/downloads/releases/download/v15.01.01/ipop-15.01.01_centos7.tar.gz
+    wget https://github.com/ipop-project/downloads/releases/download/v15.01.01/ipop-15.01.01_centos7.tar.gz
     tar xvzf ipop-15.01.01_centos7.tar.gz
     cd ipop-15.01.01_centos7
     ```
