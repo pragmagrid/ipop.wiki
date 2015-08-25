@@ -32,5 +32,7 @@ If you see the contents of remote file "welcome.txt" you are good to go.
 References:  
 [NFS tutorial for Ubuntu](http://www.ubuntugeek.com/how-to-configure-nfs-server-and-client-configuration-on-ubuntu-14-04.html)  
 
-[Ubuntu- NFS Docs-Official](https://help.ubuntu.com/community/SettingUpNFSHowTo#NFS_Client)
+[Ubuntu- NFS Docs-Official](https://help.ubuntu.com/community/SettingUpNFSHowTo#NFS_Client)  
+  
+[NFS with IPv6](https://ekuric.wordpress.com/2012/12/29/export-nfs4-share-and-mount-it-using-ipv6-address/)
 
