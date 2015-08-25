@@ -44,7 +44,7 @@ none                                                                 100M   52K 
 $ cat pragmadrive/welcome.txt 
 Welcome to PragmaDrive!!!
 ```  
-If you see the contents of remote file "welcome.txt" you are good to go.    
+I used directories "pragmadrive","pragmadrive6" to mount the exports via IPv4 and  via IPv6 respectively.If you can see the contents of remote file "welcome.txt" you are good to go.    
 
 References:  
 [NFS tutorial for Ubuntu](http://www.ubuntugeek.com/how-to-configure-nfs-server-and-client-configuration-on-ubuntu-14-04.html)  
