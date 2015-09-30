@@ -2,7 +2,7 @@ User | Institution | IPv4 | IPv6 | NFS Export
 ---------|--------|--------|-------|-------|
 IPOP | University of Florida  | 10.254.0.1 | fd50:dbc:41f2:4a3c:c31d:cee6:fefa:7f9 |/home/ipop-user/PragmaDrive
 Saumitra Aditya | University of Florida  | 10.254.0.2 | fd50:dbc:41f2:4a3c:7bfb:6d02:2d0b:8d3f | None  
-Renato Figueiredo | University of Florida | 10.254.0.3 | fd50:dbc:41f2:4a3c:e747:ed2d:d1f:2900 | None  
+Renato Figueiredo | University of Florida | 10.254.0.3 | fd50:dbc:41f2:4a3c:e747:ed2d:d1f:2900 |/home/ipop-user/PragmaDrive  
 Takano-Ryousei | AIST | 10.254.0.4 | not known | None  
 Kohei Ichikawa | NAIST | 10.254.0.5 | not known | None  
 Kohei Ichikawa | UCSD | 10.254.0.6 | not known | None
