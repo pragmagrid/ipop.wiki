@@ -10,6 +10,7 @@ As a first step install IPoP GVPN on your system.
 **1.**  Install NFS client.  
   
 ```bash
+sudo apt-get update
 sudo apt-get install portmap nfs-common
 ```    
 **2.** Create a directory to be used as mount-point for NFS.  
